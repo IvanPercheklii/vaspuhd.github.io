@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Для тебя 💗</title>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ЭКРАН 1: котик + секретный код -->
+  <section class="screen active" id="lock">
+    <div class="card lock-card" id="lockCard">
+      <div class="cat-wrap">
+        <div class="cat-heart">💗</div>
+        <div class="cat">
+          <div class="tail"></div>
+          <div class="body"><div class="foot l"></div><div class="foot r"></div></div>
+          <div class="ear l"></div><div class="ear r"></div>
+          <div class="head">
+            <div class="eye l"></div><div class="eye r"></div>
+            <div class="blush l"></div><div class="blush r"></div>
+            <div class="nose"></div>
+            <div class="mouth">ω</div>
+          </div>
+          <div class="paw"></div>
+        </div>
+      </div>
+      <h2 class="script">Введи секретный код</h2>
+      <input type="password" id="code" placeholder="••••">
+      <button class="btn" id="enterBtn">Войти</button>
+      <div class="error" id="error"></div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 2: приветствие -->
+  <section class="screen" id="welcome">
+    <h1 class="welcome-text script">Привет, пипиня</h1>
+  </section>
+
+  <!-- ЭКРАН 3: главная -->
+  <section class="screen" id="main">
+    <div class="tabs">
+      <button class="tab active" data-tab="letter">💌 Письмо</button>
+      <button class="tab" data-tab="notes">📝 Заметки</button>
+      <button class="tab" data-tab="gallery">🌷 Галерея</button>
+    </div>
+
+    <div class="card content">
+      <!-- ПИСЬМО -->
+      <div class="panel active" id="letter">
+        <h3>Моя любимая</h3>
+        <div class="letter-head script" id="letterHead">Письмо для тебя 💌</div>
+        <div class="letter-body" id="letterBody"></div>
+
+        <div class="question" id="question">
+          <h4 class="script">Ты меня прощаешь? 🥺</h4>
+          <div class="answers">
+            <button class="btn" id="yesBtn">Да 💗</button>
+            <button class="btn btn-no" id="noBtn">Нет</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ЗАМЕТКИ -->
+      <div class="panel" id="notes">
+        <h3>Пара напоминаний для тебя</h3>
+        <div class="item"><span class="icon">💗</span><div>Ты самая красивая, даже когда так не думаешь</div></div>
+        <div class="item"><span class="icon">💗</span><div>У тебя самый лучший смех на свете</div></div>
+        <div class="item"><span class="icon">💗</span><div>С тобой даже обычный день становится хорошим</div></div>
+        <div class="item"><span class="icon">💗</span><div>Ты умнее и сильнее, чем сама о себе думаешь</div></div>
+        <div class="item"><span class="icon">💗</span><div>Я в тебя верю, ты справишься со всем</div></div>
+        <div class="item"><span class="icon">💗</span><div>Ты моя, всегда</div></div>
+
+        <h3 class="coupons-title">Купоны для тебя 🎟️</h3>
+        <p class="coupons-hint">Нажми на купон, чтобы его открыть</p>
+        <div class="coupons">
+          <div class="coupon">
+            <div class="coupon-inner">
+              <div class="coupon-front"><span>🍰</span>Свидание</div>
+              <div class="coupon-back">
+                <p>Идём куда захочешь. Место выбираешь ты</p>
+                <button class="coupon-btn">Активировать</button>
+              </div>
+            </div>
+          </div>
+          <div class="coupon">
+            <div class="coupon-inner">
+              <div class="coupon-front"><span>🤗</span>Обнимашки</div>
+              <div class="coupon-back">
+                <p>Безлимитные обнимашки в любое время</p>
+                <button class="coupon-btn">Активировать</button>
+              </div>
+            </div>
+          </div>
+          <div class="coupon">
+            <div class="coupon-inner">
+              <div class="coupon-front"><span>👑</span>«Ты права»</div>
+              <div class="coupon-back">
+                <p>Одноразовый. Я без споров признаю, что ты права 😼</p>
+                <button class="coupon-btn">Активировать</button>
+              </div>
+            </div>
+          </div>
+          <div class="coupon">
+            <div class="coupon-inner">
+              <div class="coupon-front"><span>🎬</span>Вечер фильмов</div>
+              <div class="coupon-back">
+                <p>Фильм выбираешь ты, я не жалуюсь и не засыпаю</p>
+                <button class="coupon-btn">Активировать</button>
+              </div>
+            </div>
+          </div>
+          <div class="coupon">
+            <div class="coupon-inner">
+              <div class="coupon-front"><span>🍫</span>Вкусняшка</div>
+              <div class="coupon-back">
+                <p>Приношу тебе любую вкусняшку, какую захочешь</p>
+                <button class="coupon-btn">Активировать</button>
+              </div>
+            </div>
+          </div>
+          <div class="coupon">
+            <div class="coupon-inner">
+              <div class="coupon-front"><span>✨</span>Желание</div>
+              <div class="coupon-back">
+                <p>Одно любое желание (в пределах разумного 🙈)</p>
+                <button class="coupon-btn">Активировать</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+  <!-- ГАЛЕРЕЯ: замени <div class="ph">🌷</div> на <img src="photos/1.jpg"> -->
+  <div class="coupon-back">
+      <div class="panel" id="gallery">
+        <h3>ЗАГОЛОВОК ГАЛЕРЕИ</h3>
+        <div class="gallery">
+            <img src="images/photo1.jpg">
+            <img src="images/photo2.jpg">
+            <img src="images/photo3.jpg">
+            <img src="images/photo4.jpg">
+            <img src="images/photo5.jpg">
+            <img src="images/photo6.jpg">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Экран после «Да» -->
+  <div class="yay" id="yay">
+    <div class="yay-emoji">🥰</div>
+    <h2 class="script">Ура! Я тебя очень люблю 💗</h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
